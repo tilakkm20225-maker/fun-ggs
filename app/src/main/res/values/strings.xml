@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SentinelNet</string>
+    <string name="notification_channel_name">Breach Alerts</string>
+    <string name="notification_channel_desc">Real-time cybersecurity anomalies and threat breach notifications</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_threats">Threats</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_crypto">Crypto</string>
+</resources>

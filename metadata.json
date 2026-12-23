@@ -1,0 +1,6 @@
+{
+  "name": "SentinelNet",
+  "description": "Real-time cybersecurity threat intelligence, network traffic monitor, tamper-evident breach alerting, and SHA-256 / AES-256-GCM cryptography toolkit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
